@@ -1,0 +1,10 @@
+{
+  "worktree": {
+    "setup": [
+      "npm ci --no-audit --no-fund"
+    ]
+  },
+  "scripts": {
+    "build": { "command": "npm run build" }
+  }
+}
