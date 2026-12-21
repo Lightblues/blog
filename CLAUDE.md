@@ -23,7 +23,7 @@ npx hexo clean      # clear cache
 ## DNS Management
 
 ```bash
-cd scripts/dns
+cd tools/dns
 
 # Requires env vars:
 #   TENCENTCLOUD_SECRET_ID_MAIN
@@ -77,7 +77,7 @@ Defaults to web-only publish (does not send subscriber emails unless `--send-ema
 
 - Wiki/Notes: `~/Projects/output/wiki` → `notes.easonsi.site`
 - Assets: `~/Projects/output/assets` → jsdelivr CDN
-- DNS scripts: `scripts/dns/`
+- DNS scripts: `tools/dns/`
 
 ## Specs & Decisions
 

@@ -129,14 +129,8 @@ plugins:
   - hexo-generator-search # 本地搜索 https://github.com/wzpan/hexo-generator-search
   - hexo-generator-index # 文章置顶 https://github.com/hexojs/hexo-generator-index
   - hexo-abbrlink # 数字链接 https://github.com/rozbo/hexo-abbrlink
-  # - hexo-renderer-kramed    # https://www.npmjs.com/package/hexo-renderer-kramed
-  - hexo-offline # WPA
   - hexo-wordcount # 字数统计 https://github.com/willin/hexo-wordcount
-  - hexo-butterfly-douban # https://github.com/jerryc127/butterfly-plugins/tree/main/hexo-butterfly-douban
   - hexo-generator-sitemap # 生成 sitemap
-  - hexo-renderer-pandoc
-  # - hexo-butterfly-artitalk # 说说，主题自带 https://github.com/jerryc127/butterfly-plugins/tree/main/hexo-butterfly-artitalk
-  # ====== 默认有的插件
   - hexo-generator-archive # https://github.com/hexojs/hexo-generator-archive
 
 # RSS https://github.com/hexojs/hexo-generator-feed
@@ -167,40 +161,6 @@ abbrlink:
   auto_date: false #enable auto date, it can auto fill the date by time today
   force: false #enable force mode,in this mode, the plugin will ignore the cache, and calc the abbrlink for every post even it already had abbrlink.
 
-# 豆瓣 https://github.com/jerryc127/butterfly-plugins/tree/main/hexo-butterfly-douban
-# 还是不要 builtin，这个时时渲染的时候都要执行，调试其他文件的时候要等好久；反正书+电影模块不需要调试了，每次deploy的时候记得 `hexo douban` 一下
-douban:
-  user: easonshi99
-  builtin: false # false 需要在 hexo g 後再運行 `hexo douban`
-  book:
-    title: "Books"
-    quote: "The thousand faces of the world..."
-    meta: true
-    comments: true
-    top_img: https://cdn.jsdelivr.net/gh/lightblues/assets@main/blog/Ukiyo-e/ukiyo-e-00007.jpg
-    aside: true
-    path: books
-    limit:
-  movie:
-    title: "Movies"
-    quote: "且将新火试新茶"
-    meta: true
-    comments: true
-    top_img: https://cdn.jsdelivr.net/gh/lightblues/assets@main/blog/Ukiyo-e/ukiyo-e-00008.jpg
-    aside: true
-    path: movies
-    limit:
-  # game:
-  #   title: 'This is my game title'
-  #   quote: 'This is my game quote'
-  #   meta: true
-  #   comments: true
-  #   top_img:
-  #   aside: true
-  #   path: games
-  #   limit:
-  timeout: 10000
-
 # https://github.com/hexojs/hexo-generator-sitemap
 sitemap:
   path: sitemap.xml
@@ -208,16 +168,6 @@ sitemap:
   rel: false
   tags: true
   categories: true
-
-# see https://artitalk.js.org/
-artitalk:
-  enable: true
-  appId: "Jghc9UtsSR6TniTz8qkdPdQm-MdYXbMMI"
-  appKey: "WKB2zmkywx7bO8FPpegtkbP3"
-  path:
-  js:
-  option:
-  front_matter:
 
 # hexo-generator-archive
 archive_generator:
@@ -227,13 +177,4 @@ archive_generator:
   monthly: true
   daily: false
   order_by: -date
-
-# https://github.com/wzpan/hexo-renderer-pandoc
-# 另外需要配合主题中将 mathjax 打开
-pandoc:
-  filters:
-  extra:
-  template:
-  meta:
-  mathEngine:
 
