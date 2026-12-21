@@ -2,15 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://blog.easonsi.site/tags/index.html</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.easonsi.site/gallery/cosmos.html</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -56,7 +47,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/gallery/samurai-champloo.html</loc>
+    <loc>https://blog.easonsi.site/gallery/index.html</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -65,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/gallery/index.html</loc>
+    <loc>https://blog.easonsi.site/gallery/samurai-champloo.html</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -83,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/posts/f6a33ed0/</loc>
+    <loc>https://blog.easonsi.site/tags/index.html</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -92,7 +83,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/posts/1ab93f10/</loc>
+    <loc>https://blog.easonsi.site/posts/f6a33ed0/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -111,6 +102,15 @@
   
   <url>
     <loc>https://blog.easonsi.site/posts/81a40e46/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.easonsi.site/posts/1ab93f10/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -164,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/posts/511ce731/</loc>
+    <loc>https://blog.easonsi.site/posts/70447ef0/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -173,7 +173,7 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/posts/70447ef0/</loc>
+    <loc>https://blog.easonsi.site/posts/511ce731/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -245,15 +245,6 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/posts/440b3fc6/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.easonsi.site/posts/b40421d0/</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -264,6 +255,15 @@
   
   <url>
     <loc>https://blog.easonsi.site/posts/6faa6f6a/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.easonsi.site/posts/440b3fc6/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -386,14 +386,14 @@
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/tags/%E5%AA%92%E4%BB%8B/</loc>
+    <loc>https://blog.easonsi.site/tags/%E5%85%83%E5%AE%87%E5%AE%99/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.easonsi.site/tags/%E5%85%83%E5%AE%87%E5%AE%99/</loc>
+    <loc>https://blog.easonsi.site/tags/%E5%AA%92%E4%BB%8B/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
