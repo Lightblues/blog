@@ -51,6 +51,22 @@ cd ~/Projects/output/blog/scripts/dns && python purge_jsdelivr.py
 
 URL pattern: `https://cdn.jsdelivr.net/gh/lightblues/assets@main/blog/{category}/{file}`
 
+## Substack Cross-Post
+
+Single Markdown post in `source/_posts/` drives both Hexo (`blog.easonsi.site`) and Substack (`easonsi.substack.com`):
+
+- Frontmatter mapping: `title` → `draft_title`, `description` → `draft_subtitle`, `cover` → `cover_image` (+ top image unless the body starts with it or `--no-cover-body` is passed), `cover_caption` → caption on the auto-inserted top cover image, `date` → `post_date` when `--backdate` is passed.
+- Image captions: Butterfly `photofigcaption: true` is enabled, so standard `![caption](url)` renders as `<figure>` + `<figcaption>` on Hexo and as `captionedImage` on Substack.
+- Headings: use `## ` for top-level sections.
+- Script lives in `tools/publish-substack.mjs` (outside `scripts/` so Hexo does not try to load it as a plugin).
+
+```bash
+node tools/publish-substack.mjs source/_posts/newsletter/26w51.md --dry-run
+node tools/publish-substack.mjs source/_posts/newsletter/26w51.md --publish --backdate
+```
+
+Defaults to web-only publish (does not send subscriber emails unless `--send-email` is explicitly passed). Backdating only works after publish (Substack API returns 400 on drafts).
+
 ## Coding Style
 
 - Blog posts in `source/_posts/` as Markdown
